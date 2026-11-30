@@ -1,0 +1,25 @@
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Secrets
+.env
+*.env
+secrets.*
+hf_token*
+
+# Large data and model artifacts
+*.npy
+*.joblib
+*.pkl
+*.h5
+*.keras
+*.gguf
+*.zip
+
+# OS
+.DS_Store
+Thumbs.db
